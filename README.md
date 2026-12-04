@@ -52,4 +52,4 @@ Sehari-hari saya membangun dan memelihara aplikasi di lingkungan **Direktorat Je
 
 ### 📫 Kontak
 
-<a href="https://www.linkedin.com/in/muhammad-satria-perwira-negara-9b537b454/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Satria_Perwira_Negara-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/m-satria-perwira-negara/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Satria_Perwira_Negara-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
