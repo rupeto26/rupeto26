@@ -1,4 +1,4 @@
-<h1 align="center">Halo, saya Ega 👋</h1>
+<h1 align="center">Halo, saya Satria 👋</h1>
 
 <p align="center">
   <b>Pranata Komputer di Kementerian ATR/BPN</b><br>
