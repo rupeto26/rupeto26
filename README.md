@@ -34,6 +34,7 @@ Sehari-hari saya membangun dan memelihara aplikasi di lingkungan **Direktorat Je
 | **SIMBADA** | Manajemen persediaan barang: stok per lokasi, barang masuk/keluar dengan alur persetujuan, stock opname, dokumen ber-QR verifikasi, laporan Excel/PDF, dan PWA. | Laravel 13 · Tailwind · Docker |
 | **Portal PSKP** | Portal katalog aplikasi dengan Single Sign-On (Keycloak/OIDC) dan database MariaDB terpusat untuk aplikasi-aplikasi PSKP. | Laravel · Keycloak · MariaDB · Docker |
 | **Rekrutmen** | Aplikasi seleksi tenaga sub-profesional: login peserta sesuai jadwal tes, panel panitia, dan penilaian. | Laravel 13 · Tailwind |
+| **MUSTIRAPI** | Arsip digital kelurahan (Mustikasari Tertib Rapi Arsip): formulir arsip dinamis yang diatur admin, klasifikasi, hak akses per peran, audit log, dashboard, dan backup otomatis ke Google Drive. | Laravel 12 · Vue 3 · MySQL · Docker |
 
 ### 🌐 Proyek publik
 
@@ -47,4 +48,8 @@ Sehari-hari saya membangun dan memelihara aplikasi di lingkungan **Direktorat Je
 - **Database:** Oracle (SQL & PL/SQL), MySQL/MariaDB, desain skema, optimasi query untuk dashboard dan laporan
 - **Frontend:** Vue 3, Blade, Tailwind CSS, PWA
 - **DevOps:** Docker, Git (GitLab/GitHub), deployment ke cPanel dan server Linux
-- **Integrasi:** SSO Keycloak (OIDC), ekspor Excel/PDF, verifikasi dokumen dengan QR
+- **Integrasi:** SSO Keycloak (OIDC), ekspor Excel/PDF, verifikasi dokumen dengan QR, backup ke Google Drive
+
+### 📫 Kontak
+
+<a href="https://www.linkedin.com/in/muhammad-satria-perwira-negara-9b537b454/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad_Satria_Perwira_Negara-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
