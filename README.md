@@ -27,20 +27,16 @@ Sehari-hari saya membangun dan memelihara aplikasi di lingkungan **Direktorat Je
 
 > Kode sumber proyek-proyek ini bersifat internal instansi. Yang ditampilkan di sini adalah ringkasan, peran, dan teknologi yang dipakai.
 
-| Proyek | Ringkasan | Teknologi |
-|---|---|---|
-| **JUSTISIA** | Sistem penanganan sengketa, konflik, dan perkara pertanahan: register kasus, alur proses berjenjang Kantah–Kanwil–Pusat, dashboard monitoring, dan pelaporan. | Laravel · Oracle · Blade |
-| **Ensiklopedia Putusan** | Katalog putusan pengadilan pertanahan berkekuatan hukum tetap, dengan pencarian, analisis tipologi sengketa, dan pelaporan. | Laravel · Oracle 21c · PL/SQL |
-| **SIMBADA** | Manajemen persediaan barang: stok per lokasi, barang masuk/keluar dengan alur persetujuan, stock opname, dokumen ber-QR verifikasi, laporan Excel/PDF, dan PWA. | Laravel 13 · Tailwind · Docker |
-| **Portal PSKP** | Portal katalog aplikasi dengan Single Sign-On (Keycloak/OIDC) dan database MariaDB terpusat untuk aplikasi-aplikasi PSKP. | Laravel · Keycloak · MariaDB · Docker |
-| **Rekrutmen** | Aplikasi seleksi tenaga sub-profesional: login peserta sesuai jadwal tes, panel panitia, dan penilaian. | Laravel 13 · Tailwind |
-| **MUSTIRAPI** | Arsip digital kelurahan (Mustikasari Tertib Rapi Arsip): formulir arsip dinamis yang diatur admin, klasifikasi, hak akses per peran, audit log, dashboard, dan backup otomatis ke Google Drive. | Laravel 12 · Vue 3 · MySQL · Docker |
+- **JUSTISIA** — Sistem penanganan sengketa, konflik, dan perkara pertanahan: register kasus, alur berjenjang Kantah–Kanwil–Pusat, dashboard monitoring, dan pelaporan.<br>`Laravel` `Oracle` `Blade`
+- **Ensiklopedia Putusan** — Katalog putusan pengadilan pertanahan berkekuatan hukum tetap, dengan pencarian, analisis tipologi sengketa, dan pelaporan.<br>`Laravel` `Oracle 21c` `PL/SQL`
+- **SIMBADA** — Manajemen persediaan barang: stok per lokasi, alur persetujuan, stock opname, dokumen ber-QR, laporan Excel/PDF, dan PWA.<br>`Laravel 13` `Tailwind` `Docker`
+- **Portal PSKP** — Portal katalog aplikasi dengan Single Sign-On dan database terpusat untuk aplikasi-aplikasi PSKP.<br>`Laravel` `Keycloak` `MariaDB` `Docker`
+- **Rekrutmen** — Aplikasi seleksi tenaga sub-profesional: login peserta sesuai jadwal tes, panel panitia, dan penilaian.<br>`Laravel 13` `Tailwind`
+- **MUSTIRAPI** — Arsip digital kelurahan: formulir arsip dinamis, klasifikasi, hak akses per peran, audit log, dashboard, dan backup otomatis ke Google Drive.<br>`Laravel 12` `Vue 3` `MySQL` `Docker`
 
 ### 🌐 Proyek publik
 
-| Proyek | Ringkasan |
-|---|---|
-| [**laravel-dokumen-qr**](https://github.com/rupeto26/laravel-dokumen-qr) | Penerbitan dokumen PDF ber-QR dengan penomoran otomatis, halaman verifikasi publik, deteksi perubahan data, dan 17 test otomatis. Laravel 13 · Tailwind · PHPUnit |
+- [**laravel-dokumen-qr**](https://github.com/rupeto26/laravel-dokumen-qr) — Penerbitan dokumen PDF ber-QR dengan penomoran otomatis, halaman verifikasi publik, deteksi perubahan data, dan 17 test otomatis.<br>`Laravel 13` `Tailwind` `PHPUnit`
 
 ### 🧰 Keahlian
 
