@@ -35,6 +35,12 @@ Sehari-hari saya membangun dan memelihara aplikasi di lingkungan **Direktorat Je
 | **Portal PSKP** | Portal katalog aplikasi dengan Single Sign-On (Keycloak/OIDC) dan database MariaDB terpusat untuk aplikasi-aplikasi PSKP. | Laravel · Keycloak · MariaDB · Docker |
 | **Rekrutmen** | Aplikasi seleksi tenaga sub-profesional: login peserta sesuai jadwal tes, panel panitia, dan penilaian. | Laravel 13 · Tailwind |
 
+### 🌐 Proyek publik
+
+| Proyek | Ringkasan |
+|---|---|
+| [**laravel-dokumen-qr**](https://github.com/rupeto26/laravel-dokumen-qr) | Penerbitan dokumen PDF ber-QR dengan penomoran otomatis, halaman verifikasi publik, deteksi perubahan data, dan 17 test otomatis. Laravel 13 · Tailwind · PHPUnit |
+
 ### 🧰 Keahlian
 
 - **Backend:** Laravel, REST API, autentikasi & hak akses berbasis peran, antrean (queue), audit log
