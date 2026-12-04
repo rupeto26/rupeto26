@@ -1,7 +1,7 @@
-<h1 align="center">Halo, saya Satria 👋</h1>
+<h1 align="center">Halo, saya Ega 👋</h1>
 
 <p align="center">
-  <b>ASN Pranata Komputer di Kementerian ATR/BPN</b><br>
+  <b>PNS Pranata Komputer di Kementerian ATR/BPN</b><br>
   Full-stack developer yang membangun sistem informasi pertanahan, dari database Oracle sampai antarmuka pengguna.
 </p>
 
